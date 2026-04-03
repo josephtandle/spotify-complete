@@ -1,0 +1,17 @@
+name: spotify-complete
+display_name: "Spotify Complete"
+description: "Complete Spotify MCP server. Control playback, manage playlists, search music, follow artists, and track listening habits — all from your AI assistant."
+tagline: "Stop manually managing your Spotify playlists."
+version: 1
+runtime: typescript
+env:
+  - name: SPOTIFY_CLIENT_ID
+    description: Spotify app client ID
+    required: true
+  - name: SPOTIFY_CLIENT_SECRET
+    description: Spotify app client secret
+    required: true
+  - name: SPOTIFY_REFRESH_TOKEN
+    description: Spotify OAuth refresh token
+    required: true
+tags: [spotify, music, playlists, podcasts, streaming, automation, entertainment]
